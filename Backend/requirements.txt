@@ -122,6 +122,7 @@
 
 django
 django-cors-headers
+django-ratelimit
 djangorestframework
 djangorestframework_simplejwt
 duckduckgo_search
@@ -138,6 +139,7 @@ numpy
 pandas
 pillow
 psycopg2-binary
+python-dotenv
 requests
 sacremoses
 scikit-learn
